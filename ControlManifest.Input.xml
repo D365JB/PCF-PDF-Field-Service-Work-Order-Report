@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="Contoso" constructor="ExportPdfControl" version="1.0.0" display-name-key="Control_Display_Name" description-key="Control_Description" control-type="standard">
+    <property name="hostValue" display-name-key="HostValue_Display_Name" description-key="HostValue_Description" of-type="SingleLine.Text" usage="bound" required="true" />
+    <property name="fieldsCsv" display-name-key="FieldsCsv_Display_Name" description-key="FieldsCsv_Description" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="layoutJson" display-name-key="LayoutJson_Display_Name" description-key="LayoutJson_Description" of-type="Multiple" usage="input" required="false" />
+    <property name="brandingJson" display-name-key="BrandingJson_Display_Name" description-key="BrandingJson_Description" of-type="Multiple" usage="input" required="false" />
+    <property name="signatureFieldMapJson" display-name-key="SignatureMap_Display_Name" description-key="SignatureMap_Description" of-type="Multiple" usage="input" required="false" />
+    <property name="fileNamePattern" display-name-key="FileName_Display_Name" description-key="FileName_Description" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="exportButtonLabel" display-name-key="ExportButton_Display_Name" description-key="ExportButton_Description" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="templateTableLogicalName" display-name-key="TemplateTable_Display_Name" description-key="TemplateTable_Description" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="templateId" display-name-key="TemplateId_Display_Name" description-key="TemplateId_Description" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="uiMode" display-name-key="UiMode_Display_Name" description-key="UiMode_Description" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="configJson" display-name-key="ConfigJson_Display_Name" description-key="ConfigJson_Description" of-type="Multiple" usage="input" required="false" />
+
+    <resources>
+      <code path="src/index.ts" order="1" />
+      <css path="css/ExportPdfControl.css" order="1" />
+      <resx path="strings/ExportPdfControl.1033.resx" version="1.0.0" />
+    </resources>
+
+    <feature-usage>
+      <uses-feature name="WebAPI" required="true" />
+    </feature-usage>
+  </control>
+</manifest>

@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+out/
+obj/
+bin/
+*.zip
+
+# Power Platform temp wrappers
+**/PowerAppsToolsTemp_*/
+
+# VS Code / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+*.user
+*.suo

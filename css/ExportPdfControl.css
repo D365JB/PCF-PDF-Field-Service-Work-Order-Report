@@ -1,0 +1,196 @@
+.pdf-export-root {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  max-width: 980px;
+  min-height: 420px;
+  background: #ffffff;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.pdf-builder-panel {
+  width: 100%;
+  border: 1px solid #e2e2e2;
+  border-radius: 6px;
+  padding: 12px;
+  box-sizing: border-box;
+  background: #fafafa;
+}
+
+.pdf-builder-heading {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.pdf-template-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) auto auto;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.pdf-config-panel {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.pdf-config-panel textarea {
+  width: 100%;
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 12px;
+  font-family: Consolas, "Courier New", monospace;
+  box-sizing: border-box;
+}
+
+.pdf-config-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.pdf-builder-grid,
+.pdf-row-composer {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.pdf-field-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pdf-field-wrapper label {
+  font-size: 12px;
+  color: #555;
+}
+
+.pdf-field-wrapper input,
+.pdf-field-wrapper select,
+.pdf-field-wrapper textarea {
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 12px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.pdf-rows-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pdf-rows-section {
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  padding: 8px;
+  background: #fff;
+}
+
+.pdf-rows-section-title {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.pdf-row-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.pdf-row-item span {
+  flex: 1;
+}
+
+.pdf-row-action {
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  background: #ffffff;
+  font-size: 12px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.pdf-row-remove {
+  color: #a4262c;
+}
+
+.pdf-rows-empty {
+  font-size: 12px;
+  color: #666;
+  border: 1px dashed #cfcfcf;
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.pdf-export-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.pdf-export-button {
+  border: 1px solid #d1d1d1;
+  border-radius: 4px;
+  background-color: #005a9c;
+  color: #ffffff;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.pdf-export-button:hover {
+  filter: brightness(0.95);
+}
+
+.pdf-export-preview-button {
+  background-color: #ffffff;
+  color: #005a9c;
+}
+
+.pdf-add-row-button {
+  align-self: end;
+  background-color: #107c10;
+}
+
+.pdf-save-button {
+  background-color: #8764b8;
+}
+
+.pdf-refresh-button {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.pdf-duplicate-button {
+  background-color: #ffffff;
+  color: #005a9c;
+}
+
+.pdf-config-button {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.pdf-export-status {
+  font-size: 12px;
+  color: #444444;
+}

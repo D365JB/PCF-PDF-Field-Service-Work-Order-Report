@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="Control_Display_Name" xml:space="preserve">
+    <value>Field Service PDF Export</value>
+  </data>
+  <data name="Control_Description" xml:space="preserve">
+    <value>Export Dataverse record fields to a branded PDF using an editable JSON template.</value>
+  </data>
+
+  <data name="HostValue_Display_Name" xml:space="preserve"><value>Host Field</value></data>
+  <data name="HostValue_Description" xml:space="preserve"><value>Bound host field used to place this control on a form.</value></data>
+
+  <data name="FieldsCsv_Display_Name" xml:space="preserve"><value>Fields (CSV)</value></data>
+  <data name="FieldsCsv_Description" xml:space="preserve"><value>Comma-separated Dataverse field logical names.</value></data>
+
+  <data name="LayoutJson_Display_Name" xml:space="preserve"><value>Layout JSON</value></data>
+  <data name="LayoutJson_Description" xml:space="preserve"><value>Editable JSON layout with sections and rows.</value></data>
+
+  <data name="BrandingJson_Display_Name" xml:space="preserve"><value>Branding JSON</value></data>
+  <data name="BrandingJson_Description" xml:space="preserve"><value>Editable JSON branding (colors/logoDataUrl).</value></data>
+
+  <data name="SignatureMap_Display_Name" xml:space="preserve"><value>Signature Field Map JSON</value></data>
+  <data name="SignatureMap_Description" xml:space="preserve"><value>Map signature placeholders to Dataverse fields.</value></data>
+
+  <data name="FileName_Display_Name" xml:space="preserve"><value>File Name Pattern</value></data>
+  <data name="FileName_Description" xml:space="preserve"><value>Example: WorkOrder-{{msdyn_name}}.pdf</value></data>
+
+  <data name="ExportButton_Display_Name" xml:space="preserve"><value>Export Button Label</value></data>
+  <data name="ExportButton_Description" xml:space="preserve"><value>Label shown on the export button.</value></data>
+
+  <data name="TemplateTable_Display_Name" xml:space="preserve"><value>Template Table Logical Name</value></data>
+  <data name="TemplateTable_Description" xml:space="preserve"><value>Optional Dataverse table containing template values.</value></data>
+
+  <data name="TemplateId_Display_Name" xml:space="preserve"><value>Template Record Id</value></data>
+  <data name="TemplateId_Description" xml:space="preserve"><value>Optional template record GUID.</value></data>
+
+  <data name="UiMode_Display_Name" xml:space="preserve"><value>UI Mode</value></data>
+  <data name="UiMode_Description" xml:space="preserve"><value>Use 'launch' for one-button export, or 'builder' for template editing UI.</value></data>
+
+  <data name="ConfigJson_Display_Name" xml:space="preserve"><value>Config JSON</value></data>
+  <data name="ConfigJson_Description" xml:space="preserve"><value>Optional single JSON configuration for layout, branding, signatureMap and fileNamePattern.</value></data>
+</root>
